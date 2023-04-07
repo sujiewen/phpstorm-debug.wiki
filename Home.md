@@ -118,7 +118,21 @@ Pory: 9011
 <br>
 Debugger: Xdebug
 <br>
-
+<br>
+<br>
+<br>
+# Edit Configuration
+<br>
+<br>
+Add: 
+<br>
+PHP Built-in Web Server
+<br>
+最后在debug configurations里面添加内建web server，注意host(localhost)和port(9011)不要写错。
+<br>
+document root（public）下需要有index.php文件
+<br>
+<br>
 
 
 
