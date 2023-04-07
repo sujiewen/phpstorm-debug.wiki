@@ -85,6 +85,7 @@ Enabled Features (through 'xdebug.mode' setting)
 # phpstorm的修改
 
 在php->debug 下修改
+<br>
 ![Debug](https://github.com/sujiewen/phpstorm-debug/raw/main/%E6%88%AA%E5%B1%8F2023-04-07%20%E4%B8%8A%E5%8D%8811.12.19.png)
 <br>
 这里端口要和php.ini一致(9001)
