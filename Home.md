@@ -81,3 +81,8 @@ Support Xdebug on Patreon, GitHub, or as a business: https://xdebug.org/support
 <br>
 Enabled Features (through 'xdebug.mode' setting)
 <br>
+
+# phpstorm的修改
+
+在php->debug 下修改
+
