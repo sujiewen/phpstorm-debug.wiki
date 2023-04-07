@@ -136,5 +136,4 @@ document root（public）下需要有index.php文件
 
 
 
-https://github.com/sujiewen/phpstorm-debug/raw/main/1680841206259.jpg
-
+![22](https://github.com/sujiewen/phpstorm-debug/raw/main/1680841206259.jpg)
